@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The most-liked dashboard uses Umbraco's own UI elements and follows the backoffice theme, including dark and high contrast.
 - README says one like per browser, matching the design notes.
 - Share links are not rendered for content with no URL.
 - `MastodonInstance` is checked at startup and must be a bare host name.

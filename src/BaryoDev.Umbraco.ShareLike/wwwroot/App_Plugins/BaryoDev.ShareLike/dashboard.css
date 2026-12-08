@@ -1,0 +1,12 @@
+.sl { padding: var(--uui-size-layout-1); display: grid; gap: var(--uui-size-space-5); font-family: var(--uui-font-family); color: var(--uui-color-text); box-sizing: border-box; }
+.sl * { box-sizing: border-box; }
+.sl-head { display: flex; align-items: center; gap: var(--uui-size-space-5); }
+.sl-head svg { height: 28px; display: block; }
+.sl-title { margin: 0; font-size: var(--uui-type-h4-size); }
+.sl-note { margin: 0; color: var(--uui-color-text-alt); font-size: var(--uui-type-small-size); }
+.sl-note uui-loader { margin-right: var(--uui-size-space-2); }
+.sl-msg { padding: var(--uui-size-space-3) var(--uui-size-space-4); background: var(--uui-color-surface); border: 1px solid var(--uui-color-border); border-radius: var(--uui-border-radius); }
+.sl-msg--danger { border-color: var(--uui-color-danger-standalone); color: var(--uui-color-danger-standalone); }
+.sl uui-table-head-cell.sl-n, .sl uui-table-cell.sl-n { text-align: right; justify-content: flex-end; }
+.sl-bar { height: var(--uui-size-space-2); margin-top: var(--uui-size-space-2); background: var(--uui-color-surface-alt); border-radius: var(--uui-border-radius); overflow: hidden; }
+.sl-bar div { height: 100%; background: var(--uui-color-interactive); border-radius: var(--uui-border-radius); }
