@@ -8,7 +8,7 @@
       "type": "dashboard",
       "alias": "BaryoDev.ShareLike.Dashboard",
       "name": "Most liked",
-      "element": "/App_Plugins/BaryoDev.ShareLike/share-like-dashboard.js",
+      "element": "/App_Plugins/BaryoDev.ShareLike/share-like-dashboard.js?v=0.1.0",
       "weight": -10,
       "meta": {
         "label": "Most liked",
