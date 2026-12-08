@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Razor">
   <PropertyGroup>
     <PackageId>BaryoDev.Umbraco.ShareLike</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.2.0</Version>
     <Authors>BaryoDev</Authors>
     <Description>Share buttons, a rate-limited like count and reading time for Umbraco 17, with a most-liked dashboard.</Description>
     <PackageTags>umbraco umbraco-marketplace share like reading-time blog</PackageTags>
