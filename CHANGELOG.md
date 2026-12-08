@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - The most-liked dashboard uses Umbraco's own UI elements and follows the backoffice theme, including dark and high contrast.
 - README says one like per browser, matching the design notes.
